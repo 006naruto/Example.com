@@ -208,11 +208,11 @@ Known phishing patterns, IPs on abuse lists, and credential harvesting patterns.
 <table>
 <tr>
 <td align="center" width="25%">
-  <a href="https://www.avrxt.in">
-    <img src="https://github.com/aviorxt.png" width="64" height="64" style="border-radius:50%" alt="aviorxt" /><br />
-    <strong>@aviorxt</strong>
+  <a href="https://www.nxtdev.xyz">
+    <img src="https://github.com/joveeno2006-pixel.png" width="64" height="64" style="border-radius:50%" alt="joveeno2006-pixel" /><br />
+    <strong>@joveeno2006-pixel</strong>
   </a><br />
-  <sub><a href="https://www.avrxt.in">avrxt.in</a></sub>
+  <sub><a href="https://www.nxtdev.xyz">www.nxtdev.xyz</a></sub>
 </td>
 <td align="center" width="25%">
   <a href="https://github.com/erroraero">
