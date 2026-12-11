@@ -222,11 +222,11 @@ Known phishing patterns, IPs on abuse lists, and credential harvesting patterns.
   <sub><a href="https://error.nxtdev.xyz">error.nxtdev.xyz</a></sub>
 </td>
 <td align="center" width="25%">
-  <a href="https://ebnn.xyz">
-    <img src="https://github.com/Ebnxyz.png" width="64" height="64" style="border-radius:50%" alt="Ebnxyz" /><br />
-    <strong>@Ebnxyz</strong>
+  <a href="https:www.nxtdev.xyz">
+    <img src="https://github.com/ashwin2006ps" width="64" height="64" style="border-radius:50%" alt="ashwin2006ps" /><br />
+    <strong>@ashwin2006ps</strong>
   </a><br />
-  <sub><a href="https://ebnn.xyz">ebnn.xyz</a></sub>
+  <sub><a href="https://www.nxtdev.xyz">www.nxtdev.xyz</a></sub>
 </td>
 <td align="center" width="25%">
   <a href="https://naruto.nxtdev.xyz">
@@ -246,6 +246,6 @@ Built with 🖤 by the nxtdev team
 
 **[nxtdev.xyz →](https://www.nxtdev.xyz)**
 
-<sub>Last updated: May 30, 2026 &nbsp;·&nbsp; [@erroraero](https://github.com/erroraero)</sub>
+<sub>Last updated: Dec 11, 2026 &nbsp;·&nbsp; [@erroraero](https://github.com/erroraero)</sub>
 
 </div>
