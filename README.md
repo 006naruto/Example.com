@@ -215,13 +215,6 @@ Known phishing patterns, IPs on abuse lists, and credential harvesting patterns.
   <sub><a href="https://www.nxtdev.xyz">www.nxtdev.xyz</a></sub>
 </td>
 <td align="center" width="25%">
-  <a href="https://github.com/erroraero">
-    <img src="https://github.com/erroraero.png" width="64" height="64" style="border-radius:50%" alt="erroraero" /><br />
-    <strong>@erroraero</strong>
-  </a><br />
-  <sub><a href="https://error.nxtdev.xyz">error.nxtdev.xyz</a></sub>
-</td>
-<td align="center" width="25%">
   <a href="https:www.nxtdev.xyz">
     <img src="https://github.com/ashwin2006ps" width="64" height="64" style="border-radius:50%" alt="ashwin2006ps" /><br />
     <strong>@ashwin2006ps</strong>
@@ -242,7 +235,7 @@ Known phishing patterns, IPs on abuse lists, and credential harvesting patterns.
 
 <div align="center">
 
-Built with 🖤 by the nxtdev team
+Built with 🖤 by the Arun and team
 
 **[nxtdev.xyz →](https://www.nxtdev.xyz)**
 
