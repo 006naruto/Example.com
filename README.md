@@ -216,7 +216,7 @@ Known phishing patterns, IPs on abuse lists, and credential harvesting patterns.
 </td>
 <td align="center" width="25%">
   <a href="https://www.nxtdev.xyz">
-    <img src="https://github.com/ashwin2006ps" width="64" height="64" style="border-radius:50%" alt="ashwin2006ps" /><br />
+    <img src="https://github.com/ashwin2006ps.png" width="64" height="64" style="border-radius:50%" alt="ashwin2006ps" /><br />
     <strong>@ashwin2006ps</strong>
   </a><br />
   <sub><a href="https://www.nxtdev.xyz">www.nxtdev.xyz</a></sub>
